@@ -24,3 +24,8 @@ jobs:
         npm test
       env:
         CI: true
+    - name: performance tests
+      run: npm run test:performance
+      env:
+        CI: true
+        PERF_BUDGET_SCALE: 2
