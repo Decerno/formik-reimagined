@@ -41,6 +41,12 @@ features are intentionally dropped:
 - No nested-path (`a.b[0].c`) `name` handling — `name` maps directly to a top
   level key of the form values.
 
+## Performance tests
+
+Run `npm run test:performance` to check reducer workloads for large forms.
+Each budget uses the median of three runs after a warm-up. These timing
+checks run separately from `npm test`.
+
 ## Attribution
 
 This library is a fork that is, in large parts, based on
